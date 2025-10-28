@@ -40,7 +40,7 @@ with col1:
     tone = st.selectbox("Tone", ["Friendly","Professional","Playful","Bold","Witty","Confident","Urgent"])
     platform = st.selectbox("Platform", ["Generic","Google Search","LinkedIn","Meta (FB/IG)","X (Twitter)"])
 with col2:
-    char_limit = st.slider("Max characters per variant", 40, 200, 90, step=5)
+    char_limit = st.slider("Max characters per variant", 40, 2000, 90, step=5)
     include_cta = st.checkbox("Include CTA line", value=True)
 
 brief = st.text_area("Campaign brief (product, audience, offer, key benefits)", height=140, placeholder="e.g., New AI note-taking app for busy consultants. 30-day free trial. Emphasize speed & privacy.")
