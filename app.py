@@ -58,7 +58,7 @@ Write {k} distinct ad variants for {platform}.
 Each variant must include a headline under {char_limit} characters{ ' and a concise CTA line' if include_cta else ''}.
 Tone: {tone}.
 Constraints: Avoid spammy punctuation. Be specific. Mirror the brief. {('Brand voice: ' + brand_rules) if brand_rules else ''}
-Return as a numbered list."""
+"""
     if examples:
         guide += """
 Examples:
